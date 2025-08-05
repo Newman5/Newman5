@@ -2,9 +2,9 @@
 ## 👋 Hi, I'm @Newman5 
 
 ## 💼 Current contributions --or-- "You might see me here"
-1️⃣Cardano's [Project Catalyst](https://projectcatalyst.io/)  
-2️⃣[Open Decentralized Innovation Network](https://ODIN.eco) - Joe Edelman's Space Trains and Social Design  
-3️⃣[Gimbalabs](https://www.gimbalabs.com)  
+1️⃣Cardano's [Project Catalyst](https://projectcatalyst.io/)  - Fund 14 is starting soon.  Just got my new Keychain ID
+2️⃣[Open Decentralized Innovation Network](https://ODIN.eco) - The Season of Collaboration is going on  
+3️⃣[Gimbalabs](https://www.gimbalabs.com)  On summer break, but I'm still working the Asteria Project and DatumDon
 
 ### ⏳ Inactive communities --or-- "You might know me from here"
 Holistic Systems Cooperative (HSC)  
@@ -12,23 +12,23 @@ Cardano RealFi Alliance (CRFC)
 Big Questions Institute (BQI)  
 U-Lab 1x  
 CS50x  
-Cardano 4 Climate..
+Cardano 4 Climate  
 SingularityNET's Deep Funding  
 Sociocracy3.0  
 
 ## 🎯 Areas of Interest
-Building on the web - Local First  
+Building on the web - Local First - RSS and open protocol networks
 Fun and functional collaboration (another word for Governance) 
 Fitness and getting back into shape 
 
 ## 🚧 Current projects
 Gimbalabs Asteria App project  
-ODIN Study Group - Networkiness.  Just made a presentation on [/Now](https://nownownow.com/) pages ... which this is an example.  
-Project Catalyst Contributions  
+Worklight Lite and Beacon - a network presence app with RSS 
+DatumDons - Gimbalabs community code review  
 
 ## 🎬 Movies, TV, Books and Entertainment
-Remake of "The Wedding Banquet"   
-Watch the New York Mets.  And other NYC sports teams... not hockey.
+Naked Gun with Liam Neeson
+Eddington with J. Phoenix
 
 ## 📍 Where am I
 New York, New York  
@@ -40,7 +40,7 @@ Bluesky - newman5.bsky.social
 
 
 ## ✨ Shiny Things
-I joined the YMCA and, while I'm not super stoked about the TaiChi ChiGong class - it's in the wrong time for me - I'm interested in using the rowing machine.  
+I got a new umbrella.  I lost the old one.  And, Kritan Kriya daily vocal meditation 
 
 ## 🥸Credits
 /Now pages are fun.  /Now pages are cool.  Find out why and how at https://nownownow.com/  
