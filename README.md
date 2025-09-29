@@ -1,12 +1,11 @@
-
 ## 👋 Hi, I'm @Newman5 
 
-## 💼 Current contributions --or-- "You might see me here"
-1️⃣Cardano's [Project Catalyst](https://projectcatalyst.io/)  - Fund 14 is starting soon.  Just got my new Keychain ID  
-2️⃣[Open Decentralized Innovation Network](https://ODIN.eco) - The Season of Collaboration is going on  
-3️⃣[Gimbalabs](https://www.gimbalabs.com)  On summer break, but I'm still working the Asteria Project and DatumDon
+## 💼 Currently
+1️⃣Cardano's [Project Catalyst](https://projectcatalyst.io/)  - Fund14 started and voting goes until Oct6th  
+2️⃣[Open Decentralized Innovation Network](https://ODIN.eco) - Turning my focus here on writing content for Collaborative Sparks website.  
+3️⃣[Gimbalabs](https://www.gimbalabs.com)  Summer project finished up and now facilitating Open Spaces governance sessions on Thursdays.  And, collaborating on a few projects, like [drep-community-platform](https://github.com/gimbalabs-builders/drep-community-platform), a web portal and discord bot for Cardano Communities. 
 
-### ⏳ Inactive communities --or-- "You might know me from here"
+### ⏳ Previously
 Holistic Systems Cooperative (HSC)  
 Cardano RealFi Alliance (CRFC)  
 Big Questions Institute (BQI)  
@@ -22,13 +21,10 @@ Fun and functional collaboration (another word for Governance)
 Fitness and getting back into shape  
 
 ## 🚧 Current projects
-Gimbalabs Asteria App project  
-Worklight Lite and Beacon - a network presence app with RSS  
-DatumDons - Gimbalabs community code review  
+Gimbalabs and ODIN 
 
 ## 🎬 Movies, TV, Books and Entertainment
-Naked Gun with Liam Neeson  
-Eddington with J. Phoenix  
+"Caught Stealing", the new Aronofsky movie is really fun. Filmed right in my neighborhood.  
 
 ## 📍 Where am I
 New York, New York  
@@ -40,9 +36,9 @@ Bluesky - newman5.bsky.social
 
 
 ## ✨ Shiny Things
-I got a new umbrella.  I lost the old one.  And, Kritan Kriya daily vocal meditation 
+I got a membership at my chiropractor. Weekly back cracks for me. 
 
 ## 🥸Credits
 /Now pages are fun.  /Now pages are cool.  Find out why and how at https://nownownow.com/  
 
-updated: 2025-08-05
+updated: 2025-09-29
