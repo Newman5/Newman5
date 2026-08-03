@@ -1,6 +1,6 @@
 # 👋 Hi, I'm @Newman5
 
-## 💼 Right now
+## 💼 Right now: 2026-08-03
 
 
 - Project Catalyst is starting up again under the Cardano Foundation's leadership. I'm optimistic about the reset and curious to see how the new approach unfolds.
@@ -37,7 +37,6 @@ I'm increasingly interested in whether this model applies beyond software develo
 
 ## 🎬 Movies, TV, Books and Entertainment
 
-### 🎬 Movies, TV, Books & Entertainment
 
 I recently finished *The Four Seasons* on Netflix with Tina Fey. It was a thoughtful comedy about growing older, long friendships, and how those relationships change over time. I enjoyed it more than I expected.
 
@@ -56,7 +55,7 @@ Discord - Newman5
 Masto - <https://mastodon.social/@Newman5>  
 Bluesky - newman5.bsky.social
 [Personal 11ty blog - NewmanUre.com](http://www.newmanure.com)
-Learning Log for my buddy Harsha doing and building a Go-in-15-weeks thing - it's not a devLog but a learning log and it lives inside the dev repo [learning log with 11ty](https://newman5.github.io/Go-in-15-weeks/learning-log/)
+
 
 ## ✨ Shiny Things
 
@@ -66,4 +65,4 @@ Just got a robot vacuum.  And, oddly look forward to doing the McGill 3 core exe
 
 /Now pages are fun.  /Now pages are cool.  Find out why and how at <https://nownownow.com/>  
 
-updated: 2026-01-31
+updated: 2026-08-03
