@@ -1,68 +1,50 @@
-# 👋 Hi, I'm @Newman5
+## 💼 Right now: 2026-12-19
 
-## 💼 Right now: 2026-08-03
-
-
-- Project Catalyst is starting up again under the Cardano Foundation's leadership. I'm optimistic about the reset and curious to see how the new approach unfolds.
-- Gimbalabs has been my main focus. Over the summer, H and I organized and participated in the inaugural Piece of Pie Builder Season—a different kind of hackathon centered on building in public, consistency, accountability, and collaboration rather than competition and judging. The response was encouraging, and we're already planning the next season.
-- Builder Season has become a bigger idea than a single hackathon. I'm exploring it as a reusable framework that communities can adapt to help people commit to projects, build together, and ship meaningful work.
-- ODIN (Open Decentralized Innovation Network) has been quieter for me recently, but many of the ideas I'm bringing into Gimbalabs grew directly out of my work there.
-
-### ⏳ Previously
-
-Holistic Systems Cooperative (HSC)  
-Cardano RealFi Alliance (CRFC)  
-Big Questions Institute (BQI)  
-U-Lab 1x  
-CS50x  
-Cardano 4 Climate  
-SingularityNET's Deep Funding  
-Sociocracy3.0  
+- Gimbalabs has incorporated in Delaware as a public benefit LLC. This is an important step in our development as a business. Entrepreneurship is becoming a major focus, with a simple premise: you've built a product, now build a business that sustains it.
+- Following the success of the Piece of Pie Hackathon, we're introducing the Sustainability Hackathon. The idea is to bring together a cohort of entrepreneurs building businesses in public, much the same way we've been building products in public.
+- The Cardano ecosystem is in full bear mode, but interesting developments in governance and developer tooling are keeping me engaged, not to mention work at Gimbalabs.
 
 ## 🎯 Areas of Interest
 
-Building on the web - Local First - RSS and open protocol networks  
-Fun and functional collaboration (another word for Governance)  
-Fitness and getting back into shape  
+- Entrepreneurship on the web
+- Cooperation, accountability, and the social dynamics of getting things done
+- AI-augmented development, tooling, and workflows
 
-## 🚧 Current projects
+## 🚧 Current Projects
 
-I'm helping ramp up Gimbalabs Season 7, with a big focus on moving our project management from Notion to GitHub. The goal is for each project to have its own repository, while a shared GitHub Project ties everything together with Kanban boards, issues, and milestones. We're trying to keep everything that worked well in Notion while embracing a more open, developer-friendly workflow.
+**Entrepreneurship and sustainability** — Much of my attention is on Gimbalabs and the Sustainability Hackathon. I'm particularly interested in designing spaces that enable people to pursue their own intentions while benefiting from the presence and participation of others. [Joe Edelman's writing](https://nxhx.org/) continues to be an influence on my thinking here.
 
-I've also been thinking about the future of [AlaskaGold](https://www.alaskagold.com/). The website is finally in much better shape after clearing out years of spam and neglected content, but I think the next phase is less about the website itself and more about community. I'd like to experiment with social media and find ways for travelers, guides, and local businesses to interact and share their experiences in public.
+I'm also thinking about hackathons versus curricula. Hackathons allow us to explore new territory, pave paths, and document what we discover along the way. Curricula can sometimes feel like railroading, to borrow a term from role-playing games. Both have their place, but I'm increasingly interested in the former.
 
-That connects to another project I've been excited about: Builder Season, an idea that grew out of this summer's Piece of Pie hackathon. What started as a better way to run a hackathon is beginning to feel like something more general—a framework for helping people commit to a project, build in public, stay accountable, and encourage one another through small incentives rather than direct coordination.
+**Altogether Now** — A synthesis of several projects I've been tinkering with over the years, including Worklight, Intent Loop, and my Qigong Journal. At the heart of it is a simple question: how can we help each other do the things we intend to do?
 
-I'm increasingly interested in whether this model applies beyond software development. Could it work for photographers documenting Alaska? Citizen scientists? Writers? Open-source communities? I suspect there's a broader pattern here, and I'm enjoying exploring where it leads. 
+**Holiday and home projects** — Property management, holiday activities, and a bit of travel planning.
 
 ## 🎬 Movies, TV, Books and Entertainment
 
+I've been exploring the history of the Dutch East India Company (VOC), Dutch colonial settlements in North America, and the Golden Age of Piracy. Some of this curiosity goes back to my Delaware River trip last summer, and some comes from playing Pirate Borg and exploring other tabletop and solo role-playing games.
 
-I recently finished *The Four Seasons* on Netflix with Tina Fey. It was a thoughtful comedy about growing older, long friendships, and how those relationships change over time. I enjoyed it more than I expected.
-
-I'm also looking forward to the return of *Ted Lasso*. In the meantime, I've been rewatching *Silo* on Apple TV+, which has been just as engaging the second time through.
-
-On the audiobook front, I finished *On Stranger Tides*. It has a dark Caribbean setting that keeps reminding me of *Pirates of the Caribbean* - it must be related. The inspiration came from **Pirate Borg**, a pirate-themed RPG built on the Mörk Borg ruleset. I'd love to find a group to play with someday, though for now that's more aspiration than reality. Solo RPGs are still on my "one of these days" list.
- 
+It's also rekindled my interest in genealogy. What might my ancestors have experienced crossing the Atlantic during this period of maritime trade, migration, and piracy?
 
 ## 📍 Where am I
 
-New York, New York  
+New York, New York
 
 ## 📢 Posting on
 
-Discord - Newman5  
-Masto - <https://mastodon.social/@Newman5>  
-Bluesky - newman5.bsky.social
-[Personal 11ty blog - NewmanUre.com](http://www.newmanure.com)
-
+- Discord — Newman5
+- Mastodon — https://mastodon.social/@Newman5
+- Bluesky — newman5.bsky.social
+- [Personal 11ty blog — NewmanUre.com](http://www.newmanure.com) - lost a bit of focus, but might post here 
 
 ## ✨ Shiny Things
 
-Just got a robot vacuum.  And, oddly look forward to doing the McGill 3 core exerises each day. And I want to check out [omg.lol](https://home.omg.lol/) and the status log in particular.
+**World of Warcraft** — I played WoW twenty years ago, and with WoW Forever, I've reconnected with some of my old guildmates and have been leveling up a character.
 
-## 🥸Credits
+There's something both nostalgic and insightful about returning to a place you inhabited twenty years ago, even if it's a virtual one. It's given me a renewed appreciation for role-playing games and some interesting insights into cooperation, shared quests, and the social dynamics of getting things done. I suspect some of these insights will pay dividends in our work at Gimbalabs.
 
-/Now pages are fun.  /Now pages are cool.  Find out why and how at <https://nownownow.com/>  
+## 🥸 Credits
 
-updated: 2026-08-03
+/Now pages are fun. /Now pages are cool. Find out why and how at https://nownownow.com/
+
+Updated: 2026-12-19
